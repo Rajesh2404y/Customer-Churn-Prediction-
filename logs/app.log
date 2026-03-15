@@ -1,0 +1,45 @@
+[2026-03-15 20:21:03] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\churn_model.pkl
+[2026-03-15 20:21:03] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\feature_columns.pkl
+[2026-03-15 20:21:03] INFO - src.inference.predict - Prediction: prob=0.6578 churn=True risk=Medium
+[2026-03-15 20:21:04] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\churn_model.pkl
+[2026-03-15 20:21:04] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\feature_columns.pkl
+[2026-03-15 20:21:04] INFO - src.inference.predict - Prediction: prob=0.6578 churn=True risk=Medium
+[2026-03-15 20:21:04] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\churn_model.pkl
+[2026-03-15 20:21:04] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\feature_columns.pkl
+[2026-03-15 20:21:04] INFO - src.inference.predict - Prediction: prob=0.6578 churn=True risk=Medium
+[2026-03-15 20:21:04] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\churn_model.pkl
+[2026-03-15 20:21:04] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\feature_columns.pkl
+[2026-03-15 20:21:04] INFO - src.inference.predict - Prediction: prob=0.6578 churn=True risk=Medium
+[2026-03-15 20:21:05] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\churn_model.pkl
+[2026-03-15 20:21:05] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\feature_columns.pkl
+[2026-03-15 20:21:05] INFO - src.inference.predict - Prediction: prob=0.6578 churn=True risk=Medium
+[2026-03-15 20:21:05] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\churn_model.pkl
+[2026-03-15 20:21:05] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\feature_columns.pkl
+[2026-03-15 20:21:05] INFO - src.inference.predict - Prediction: prob=0.0437 churn=False risk=Low
+[2026-03-15 20:21:05] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\churn_model.pkl
+[2026-03-15 20:21:05] INFO - src.utils.common - Loaded object from C:\Users\Rajesh Yuvaraja\OneDrive\Desktop\churn\models\feature_columns.pkl
+[2026-03-15 20:21:05] INFO - src.inference.predict - Prediction: prob=0.8204 churn=True risk=High
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Loading dataset from data\customer_churn.csv
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Dataset loaded. Shape: (7043, 21)
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Starting data cleaning...
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Removed 11 rows. Final shape: (7032, 20)
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Loading dataset from data\customer_churn.csv
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Dataset loaded. Shape: (7043, 21)
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Starting data cleaning...
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Removed 11 rows. Final shape: (7032, 20)
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Loading dataset from data\customer_churn.csv
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Dataset loaded. Shape: (7043, 21)
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Starting data cleaning...
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Removed 11 rows. Final shape: (7032, 20)
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Loading dataset from data\customer_churn.csv
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Dataset loaded. Shape: (7043, 21)
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Starting data cleaning...
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Removed 11 rows. Final shape: (7032, 20)
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Loading dataset from data\customer_churn.csv
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Dataset loaded. Shape: (7043, 21)
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Starting data cleaning...
+[2026-03-15 20:21:05] INFO - src.data.data_transformation - Removed 11 rows. Final shape: (7032, 20)
+[2026-03-15 20:21:05] INFO - src.data.data_ingestion - Loading dataset from data\customer_churn.csv
+[2026-03-15 20:21:06] INFO - src.data.data_ingestion - Dataset loaded. Shape: (7043, 21)
+[2026-03-15 20:21:06] INFO - src.data.data_transformation - Starting data cleaning...
+[2026-03-15 20:21:06] INFO - src.data.data_transformation - Removed 11 rows. Final shape: (7032, 20)

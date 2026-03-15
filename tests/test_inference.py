@@ -3,7 +3,7 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 
 import pytest
-from src.inference import predict, build_input, load_artifacts
+from src.inference.predict import predict, build_input, load_artifacts
 
 MODEL_PATH    = Path("models/churn_model.pkl")
 FEATURES_PATH = Path("models/feature_columns.pkl")

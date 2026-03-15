@@ -1,0 +1,35 @@
+project:
+  name: customer-churn-prediction
+  version: 1.0.0
+
+paths:
+  data_path: data/customer_churn.csv
+  model_path: models/churn_model.pkl
+  features_path: models/feature_columns.pkl
+  logs_dir: logs
+  monitoring_reports_dir: monitoring_reports
+  plots_dir: models
+
+data:
+  test_size: 0.2
+  random_state: 42
+  target_column: Churn_Yes
+  drop_columns:
+    - customerID
+
+feature_engineering:
+  tenure_bins: [0, 12, 36, 72]
+  tenure_labels: ["New", "Medium", "Loyal"]
+  high_spender_threshold: 80
+  long_term_threshold: 24
+  low_tenure_threshold: 12
+  high_bill_threshold: 70
+  weak_feature_threshold: 0.01
+
+model:
+  smote_random_state: 42
+  cv_folds: 5
+  scoring: roc_auc
+  optuna_trials: 50
+  threshold_range: [0.25, 0.55]
+  threshold_step: 0.05
