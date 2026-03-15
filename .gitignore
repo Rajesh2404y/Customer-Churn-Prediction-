@@ -1,0 +1,20 @@
+# Model files (too large for GitHub)
+churn_model.pkl
+feature_columns.pkl
+
+# Dataset
+customer_churn.csv
+
+# Generated plots
+eda_plots.png
+model_evaluation.png
+feature_importance.png
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env
