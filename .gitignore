@@ -10,6 +10,10 @@ eda_plots.png
 model_evaluation.png
 feature_importance.png
 
+# CatBoost temp files
+src/catboost_info/
+catboost_info/
+
 # Python cache
 __pycache__/
 *.pyc
